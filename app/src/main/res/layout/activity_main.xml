@@ -1,83 +1,103 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
     android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
     tools:context=".MainActivity">
 
-<RelativeLayout
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:background="@color/mainColor"
-    android:padding="10dp">
-    <ImageView
-        android:id="@+id/humburger"
-        android:layout_width="30dp"
-        android:layout_height="30dp"
-        android:layout_centerVertical="true"
-        android:src="@drawable/hamberger" />
-    <TextView
-        android:layout_width="wrap_content"
+    <RelativeLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_centerVertical="true"
-        android:layout_marginLeft="20sp"
-        android:layout_toRightOf="@+id/humburger"
-        android:fontFamily="@font/open_sans_semi_bold"
-        android:text="Bhejo"
-        android:textColor="@color/anti_flash_white_background"
-        android:textSize="28sp" />
+        android:background="@color/mainColor"
+        android:id="@+id/appbar"
+        android:padding="10dp">
 
-    <ImageView
-        android:layout_width="30dp"
-        android:layout_height="30dp"
-        android:layout_alignParentRight="true"
-        android:layout_centerVertical="true"
-        android:src="@drawable/search"
-        android:layout_marginRight="10dp"/>
+        <ImageView
+            android:id="@+id/humburger"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/hamberger" />
 
-</RelativeLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="20sp"
+            android:layout_toRightOf="@+id/humburger"
+            android:fontFamily="@font/open_sans_semi_bold"
+            android:text="Bhejo"
+            android:textColor="@color/anti_flash_white_background"
+            android:textSize="28sp" />
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="10dp"
+            android:src="@drawable/search" />
+
+    </RelativeLayout>
 
     <com.google.android.material.tabs.TabLayout
         android:id="@+id/tabLayout"
+        android:layout_below="@+id/appbar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:backgroundTint="@color/mainColor">
 
 
-
-
-
-<!--        <com.google.android.material.tabs.TabItem-->
-<!--            android:icon="@drawable/history" />-->
-<!--        <com.google.android.material.tabs.TabItem-->
-<!--            android:icon="@drawable/folder"/>-->
-<!--        <com.google.android.material.tabs.TabItem-->
-<!--            android:layout_width="10dp"-->
-<!--            android:layout_height="10dp"-->
-<!--            android:icon="@drawable/video_outline" />-->
-<!--        <com.google.android.material.tabs.TabItem-->
-<!--            android:layout_width="10dp"-->
-<!--            android:layout_height="10dp"-->
-<!--            android:icon="@drawable/image_outline" />-->
-<!--        <com.google.android.material.tabs.TabItem-->
-<!--            android:layout_width="10dp"-->
-<!--            android:layout_height="10dp"-->
-<!--            android:icon="@drawable/apk_outline" />-->
-<!--        <com.google.android.material.tabs.TabItem-->
-<!--            android:layout_width="10dp"-->
-<!--            android:layout_height="10dp"-->
-<!--            android:icon="@drawable/music_outline" />-->
+        <!--        <com.google.android.material.tabs.TabItem-->
+        <!--            android:icon="@drawable/history" />-->
+        <!--        <com.google.android.material.tabs.TabItem-->
+        <!--            android:icon="@drawable/folder"/>-->
+        <!--        <com.google.android.material.tabs.TabItem-->
+        <!--            android:layout_width="10dp"-->
+        <!--            android:layout_height="10dp"-->
+        <!--            android:icon="@drawable/video_outline" />-->
+        <!--        <com.google.android.material.tabs.TabItem-->
+        <!--            android:layout_width="10dp"-->
+        <!--            android:layout_height="10dp"-->
+        <!--            android:icon="@drawable/image_outline" />-->
+        <!--        <com.google.android.material.tabs.TabItem-->
+        <!--            android:layout_width="10dp"-->
+        <!--            android:layout_height="10dp"-->
+        <!--            android:icon="@drawable/apk_outline" />-->
+        <!--        <com.google.android.material.tabs.TabItem-->
+        <!--            android:layout_width="10dp"-->
+        <!--            android:layout_height="10dp"-->
+        <!--            android:icon="@drawable/music_outline" />-->
     </com.google.android.material.tabs.TabLayout>
+
     <androidx.viewpager.widget.ViewPager
         android:id="@+id/viewPager"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:layout_below="@+id/tabLayout"
         app:layout_constraintTop_toBottomOf="@+id/tabLayout"
-        tools:layout_editor_absoluteX="8dp" />
-</LinearLayout>
+        tools:layout_editor_absoluteX="8dp"/>
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SEND"
+        android:id="@+id/send"
+        android:layout_alignParentBottom="true"
+        />
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RECEIVE"
+        android:id="@+id/receive"
+        android:layout_toRightOf="@+id/send"
+        android:layout_alignParentBottom="true"
+        />
+
+</RelativeLayout>
 
 
 
