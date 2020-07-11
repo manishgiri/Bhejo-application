@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">Bhejo-application</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="apk_fragment">apk</string>
+    <string name="folder_fragment">folder</string>
+    <string name="history_fragment">history</string>
+    <string name="image_fragment">image</string>
+    <string name="music_fragment">music</string>
+    <string name="video_fragment">video</string>
 </resources>

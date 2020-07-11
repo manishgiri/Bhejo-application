@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#6200EE</color>
-    <color name="colorPrimaryDark">#3700B3</color>
-    <color name="colorAccent">#03DAC5</color>
+    <color name="colorPrimary">#5C6976</color>
+    <color name="colorPrimaryDark">#9E3BCA</color>
+    <color name="colorAccent">#6958D4</color>
+    <!--    White Theme-->
+    <color name="white_background">#ffffff</color>
+    <color name="icon_background">#7C6ADE</color>
+    <!--    Icon colour while unselected-->
+    <color name="anti_flash_white_background">#F4F4F5</color>
+    <color name="unselected_icon_background">#758799</color>
+
+    <!--    Icon Colour While selected-->
+    <color name="selectedColorFilled">#6457C3</color>
+    <color name="mainColor">#9E3BCA</color>
+
+    <color name="underHeaderBackground">#314257</color>
 </resources>

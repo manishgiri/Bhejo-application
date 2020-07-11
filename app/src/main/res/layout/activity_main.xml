@@ -1,17 +1,83 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:theme="@style/Theme.MaterialComponents.Light.NoActionBar"
     tools:context=".MainActivity">
 
-    <Button
-        android:id="@+id/button"
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/mainColor"
+    android:padding="10dp">
+    <ImageView
+        android:id="@+id/humburger"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_centerVertical="true"
+        android:src="@drawable/hamberger" />
+    <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Button"
-        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-        android:layout_centerInParent="true"
-        />
-</androidx.constraintlayout.widget.ConstraintLayout>
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="20sp"
+        android:layout_toRightOf="@+id/humburger"
+        android:fontFamily="@font/open_sans_semi_bold"
+        android:text="Bhejo"
+        android:textColor="@color/anti_flash_white_background"
+        android:textSize="28sp" />
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/search"
+        android:layout_marginRight="10dp"/>
+
+</RelativeLayout>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/mainColor">
+
+
+
+
+
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:icon="@drawable/history" />-->
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:icon="@drawable/folder"/>-->
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:layout_width="10dp"-->
+<!--            android:layout_height="10dp"-->
+<!--            android:icon="@drawable/video_outline" />-->
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:layout_width="10dp"-->
+<!--            android:layout_height="10dp"-->
+<!--            android:icon="@drawable/image_outline" />-->
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:layout_width="10dp"-->
+<!--            android:layout_height="10dp"-->
+<!--            android:icon="@drawable/apk_outline" />-->
+<!--        <com.google.android.material.tabs.TabItem-->
+<!--            android:layout_width="10dp"-->
+<!--            android:layout_height="10dp"-->
+<!--            android:icon="@drawable/music_outline" />-->
+    </com.google.android.material.tabs.TabLayout>
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toBottomOf="@+id/tabLayout"
+        tools:layout_editor_absoluteX="8dp" />
+</LinearLayout>
+
+
+
