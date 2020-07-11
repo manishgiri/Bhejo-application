@@ -13,18 +13,8 @@ import com.example.bhejo_application.R;
 
 public class ImageFragment extends Fragment {
 
-
-
     public ImageFragment() {
         // Required empty public constructor
-    }
-
-
-
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-
     }
 
     @Override

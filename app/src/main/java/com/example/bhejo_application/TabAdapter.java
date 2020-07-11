@@ -19,6 +19,7 @@ public class TabAdapter extends FragmentPagerAdapter {
     int totalTabs;
 
     public TabAdapter(Context context, FragmentManager fm, int totalTabs) {
+        //noinspection deprecation
         super(fm);
         myContext = context;
         this.totalTabs = totalTabs;

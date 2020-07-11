@@ -2,7 +2,12 @@
 <resources>
     <color name="colorPrimary">#5C6976</color>
     <color name="colorPrimaryDark">#9E3BCA</color>
-    <color name="colorAccent">#6958D4</color>
+    <color name="colorAccent">#FFFFFF</color>
+
+    <!--    <color name="colorAccent">#6958D4</color>-->
+
+<!--    Grey colour-->
+    <color name="tab_icon_unselected">#DCDCDC</color>
     <!--    White Theme-->
     <color name="white_background">#ffffff</color>
     <color name="icon_background">#7C6ADE</color>
@@ -11,7 +16,7 @@
     <color name="unselected_icon_background">#758799</color>
 
     <!--    Icon Colour While selected-->
-    <color name="selectedColorFilled">#6457C3</color>
+<!--    <color name="selectedColorFilled">#6457C3</color>-->
     <color name="mainColor">#9E3BCA</color>
 
     <color name="underHeaderBackground">#314257</color>
