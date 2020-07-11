@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:icon="@drawable/destination_icon"
+            android:id="@+id/nav_destination"
+            android:title="@string/destination" />
+        <item
+            android:icon="@drawable/invite_icon"
+            android:id="@+id/nav_invite"
+            android:title="@string/invite" />
+        <item
+            android:icon="@drawable/language_icon"
+            android:id="@+id/nav_language_change"
+            android:title="@string/language" />
+    </group>
+
+    <item android:title="Extras">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:icon="@drawable/rating_icon"
+                    android:id="@+id/nav_rating"
+                    android:title="@string/rating" />
+                <item
+                    android:icon="@drawable/help_icon"
+                    android:id="@+id/nav_help"
+                    android:title="@string/help" />
+                <item
+                    android:icon="@drawable/about_icon"
+                    android:id="@+id/nav_about"
+                    android:title="@string/about" />
+            </group>
+        </menu>
+    </item>
+</menu>

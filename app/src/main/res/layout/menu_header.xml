@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" 
+    android:layout_width="match_parent"
+    android:layout_height="120dp"
+    android:background="@color/white_background">
+    <ImageView
+        android:id="@+id/profile"
+        android:layout_width="160dp"
+        android:layout_height="175dp"
+        android:src="@drawable/profile_icon"
+        android:layout_centerVertical="true"
+        android:layout_alignParentLeft="true"/>
+    <TextView
+        android:id="@+id/userName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/user_name"
+        android:textSize="25sp"
+        android:layout_centerVertical="true"
+        android:fontFamily="@font/open_sans_regular"
+        android:layout_toRightOf="@+id/profile"
+        android:layout_marginLeft="20dp"/>
+    <ImageView
+        android:id="@+id/profileSelector"
+        android:layout_width="30dp"
+        android:layout_height="35dp"
+        android:layout_marginBottom="15dp"
+        android:layout_alignParentRight="true"
+        android:src="@drawable/select_profile_icon"
+        android:layout_centerVertical="true"/>
+
+</RelativeLayout>

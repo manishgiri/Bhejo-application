@@ -7,4 +7,12 @@
         <item name="colorAccent">@color/colorAccent</item>
     </style>
 
+<!--    Menu Style-->
+    <style name="navigationTheme">
+<!--        Color of text an icon when SELECTED-->
+        <item name="colorPrimary">@color/colorPrimary</item>
+
+<!--        Background color when SELECTED-->
+        <item name="colorControlHighlight">@color/colorPrimaryDark</item>
+    </style>
 </resources>

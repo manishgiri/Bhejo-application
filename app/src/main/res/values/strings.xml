@@ -7,4 +7,11 @@
     <string name="image_fragment">image</string>
     <string name="music_fragment">music</string>
     <string name="video_fragment">video</string>
+    <string name="destination">DESTINATION</string>
+    <string name="invite">INVITE</string>
+    <string name="language">LANGUAGE CHANGE</string>
+    <string name="rating">Rate Bhejo</string>
+    <string name="help"><![CDATA[Help & feedback]]></string>
+    <string name="about">About</string>
+    <string name="user_name">User Name</string>
 </resources>
