@@ -1,4 +1,4 @@
-package fragments;
+package com.example.bhejo_application.fragments;
 
 import android.os.Bundle;
 

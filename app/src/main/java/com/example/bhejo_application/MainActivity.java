@@ -2,12 +2,10 @@ package com.example.bhejo_application;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.content.ContextCompat;
 import androidx.core.view.GravityCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.viewpager.widget.ViewPager;
 
-import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.graphics.PorterDuff;
 import android.os.Bundle;
@@ -15,17 +13,9 @@ import android.view.MenuItem;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.RelativeLayout;
-import android.widget.Switch;
 
 import com.google.android.material.navigation.NavigationView;
 import com.google.android.material.tabs.TabLayout;
-
-import fragments.ApkFragment;
-import fragments.FolderFragment;
-import fragments.HistoryFragment;
-import fragments.ImageFragment;
-import fragments.MusicFragment;
-import fragments.VideoFragment;
 
 public class MainActivity extends AppCompatActivity implements NavigationView.OnNavigationItemSelectedListener{
 
@@ -150,6 +140,9 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
     }
 
     private void animateNavigationDrawer() {
+//        getWindow().getDecorView().setBackgroundColor(getResources().getColor(R.color.colorPrimaryDark));
+//              Change the change window background colour
+
         drawerLayout.setScrimColor( getResources().getColor(R.color.colorPrimaryDark) ); // home screen shrink color
         //Add any color or remove it to use the default one!
         //To make it transparent use Color.Transparent in side setScrimColor();
@@ -183,6 +176,7 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
             super.onBackPressed();
         }
     }
+
     @Override
     public boolean onNavigationItemSelected(@NonNull MenuItem item) {
         return true;
