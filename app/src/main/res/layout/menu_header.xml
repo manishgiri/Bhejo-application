@@ -3,7 +3,7 @@
     xmlns:android="http://schemas.android.com/apk/res/android" 
     android:layout_width="match_parent"
     android:layout_height="120dp"
-    android:background="@color/white_background">
+    android:background="@color/colorPrimaryDark">
     <ImageView
         android:id="@+id/profile"
         android:layout_width="160dp"
@@ -17,10 +17,12 @@
         android:layout_height="wrap_content"
         android:text="@string/user_name"
         android:textSize="25sp"
+        android:textColor="@color/white_background"
         android:layout_centerVertical="true"
         android:fontFamily="@font/open_sans_regular"
         android:layout_toRightOf="@+id/profile"
-        android:layout_marginLeft="20dp"/>
+        android:layout_marginRight="10dp"
+        android:layout_marginLeft="10dp"/>
     <ImageView
         android:id="@+id/profileSelector"
         android:layout_width="30dp"
