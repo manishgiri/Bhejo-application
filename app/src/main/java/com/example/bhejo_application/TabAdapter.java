@@ -6,12 +6,12 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentPagerAdapter;
 
-import fragments.ApkFragment;
-import fragments.FolderFragment;
-import fragments.HistoryFragment;
-import fragments.ImageFragment;
-import fragments.MusicFragment;
-import fragments.VideoFragment;
+import com.example.bhejo_application.fragments.ApkFragment;
+import com.example.bhejo_application.fragments.FolderFragment;
+import com.example.bhejo_application.fragments.HistoryFragment;
+import com.example.bhejo_application.fragments.ImageFragment;
+import com.example.bhejo_application.fragments.MusicFragment;
+import com.example.bhejo_application.fragments.VideoFragment;
 
 public class TabAdapter extends FragmentPagerAdapter {
 

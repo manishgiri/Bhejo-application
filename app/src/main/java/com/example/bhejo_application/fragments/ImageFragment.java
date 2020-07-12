@@ -1,4 +1,4 @@
-package fragments;
+package com.example.bhejo_application.fragments;
 
 import android.os.Bundle;
 
@@ -11,10 +11,9 @@ import android.view.ViewGroup;
 import com.example.bhejo_application.R;
 
 
-public class FolderFragment extends Fragment {
+public class ImageFragment extends Fragment {
 
-
-    public FolderFragment() {
+    public ImageFragment() {
         // Required empty public constructor
     }
 
@@ -22,6 +21,6 @@ public class FolderFragment extends Fragment {
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
         // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_folder, container, false);
+        return inflater.inflate(R.layout.fragment_image, container, false);
     }
 }

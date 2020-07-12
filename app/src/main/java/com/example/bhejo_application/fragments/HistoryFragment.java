@@ -1,4 +1,4 @@
-package fragments;
+package com.example.bhejo_application.fragments;
 
 import android.os.Bundle;
 
@@ -11,16 +11,20 @@ import android.view.ViewGroup;
 import com.example.bhejo_application.R;
 
 
-public class ImageFragment extends Fragment {
+public class HistoryFragment extends Fragment {
 
-    public ImageFragment() {
+
+
+
+    public HistoryFragment() {
         // Required empty public constructor
+
     }
 
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
         // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_image, container, false);
+        return inflater.inflate(R.layout.fragment_history, container, false);
     }
 }
