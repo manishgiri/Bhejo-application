@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="colorPrimary">#5C6976</color>
-    <color name="colorPrimaryDark">#9E3BCA</color>
+    <color name="colorPrimaryDark">#46026b</color>
     <color name="colorAccent">#FFFFFF</color>
 
     <!--    <color name="colorAccent">#6958D4</color>-->
@@ -17,7 +17,7 @@
 
     <!--    Icon Colour While selected-->
 <!--    <color name="selectedColorFilled">#6457C3</color>-->
-    <color name="mainColor">#9E3BCA</color>
+    <color name="mainColor">#46026b</color>
 
     <color name="underHeaderBackground">#314257</color>
 </resources>
