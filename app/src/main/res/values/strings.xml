@@ -1,17 +1,20 @@
 <resources>
-    <string name="app_name">Bhejo-application</string>
+    <string name="app_name" translatable="false">Bhejo</string>
     <!-- TODO: Remove or change this placeholder text -->
-    <string name="apk_fragment">apk</string>
-    <string name="folder_fragment">folder</string>
-    <string name="history_fragment">history</string>
-    <string name="image_fragment">image</string>
-    <string name="music_fragment">music</string>
-    <string name="video_fragment">video</string>
-    <string name="destination">DESTINATION</string>
-    <string name="invite">INVITE</string>
-    <string name="language">LANGUAGE CHANGE</string>
-    <string name="rating">Rate Bhejo</string>
-    <string name="help"><![CDATA[Help & feedback]]></string>
-    <string name="about">About</string>
-    <string name="user_name">User Name</string>
+    <string name="apk_fragment" translatable="false">apk</string>
+    <string name="folder_fragment" translatable="false">folder</string>
+    <string name="history_fragment" translatable="false">history</string>
+    <string name="image_fragment" translatable="false">image</string>
+    <string name="music_fragment" translatable="false">music</string>
+    <string name="video_fragment" translatable="false">video</string>
+    <string name="destination" translatable="false">DESTINATION</string>
+    <string name="invite" translatable="false">INVITE</string>
+    <string name="language" translatable="false">LANGUAGE CHANGE</string>
+    <string name="rating" translatable="false">Rate Bhejo</string>
+    <string name="help" translatable="false"><![CDATA[Help & feedback]]></string>
+    <string name="about" translatable="false">About</string>
+    <string name="user_name" translatable="false">User Name</string>
+    <string name="profile_header_name" translatable="false">Profile</string>
+    <string name="send_button" translatable="false">Send</string>
+    <string name="receive_button" translatable="false">Receive</string>
 </resources>

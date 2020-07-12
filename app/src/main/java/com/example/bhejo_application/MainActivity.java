@@ -6,13 +6,16 @@ import androidx.core.view.GravityCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.viewpager.widget.ViewPager;
 
+import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.PorterDuff;
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.MenuItem;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.RelativeLayout;
+import android.widget.Toast;
 
 import com.google.android.material.navigation.NavigationView;
 import com.google.android.material.tabs.TabLayout;
@@ -115,6 +118,14 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
 
             }
         });
+        View headerView = navigationView.getHeaderView(0);
+        headerView.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(MainActivity.this, ProfileActivity.class);
+                startActivity(intent);
+            }
+        });
 
 
     }
@@ -179,6 +190,56 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
 
     @Override
     public boolean onNavigationItemSelected(@NonNull MenuItem item) {
+        switch(item.getItemId()){
+            case(R.id.nav_destination):{
+                Toast.makeText(MainActivity.this, "Destination", Toast.LENGTH_SHORT).show();
+                break;
+            }
+            case (R.id.nav_invite):
+            {
+                Toast.makeText(MainActivity.this, "invite", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent();
+                intent.setAction(Intent.ACTION_SEND);
+                intent.putExtra(Intent.EXTRA_TEXT, "https://play.google.com/store/apps/details?id=com.facebook.lite"); //TODO: change the url of apk
+                intent.setType("text/plane");
+                startActivity(Intent.createChooser(intent,"Invite Via"));
+                break;
+            }
+            case (R.id.nav_language_change):
+            {
+                Toast.makeText(MainActivity.this, "Language", Toast.LENGTH_SHORT).show();
+                break;
+            }
+            case (R.id.nav_rating):
+            {
+                Toast.makeText(MainActivity.this, "Rating", Toast.LENGTH_SHORT).show();
+                startActivity(new Intent(Intent.ACTION_VIEW,
+                        Uri.parse("http://play.google.com/store/apps/details?id=com.facebook.lite")));
+                break;
+            }
+            case (R.id.nav_help):
+            {
+                Toast.makeText(MainActivity.this, "Help", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this, HelpActivity.class);
+                startActivity(intent);
+                break;
+            }
+            case (R.id.nav_about):
+            {
+                Intent intent = new Intent(MainActivity.this, AboutActivity.class);
+                startActivity(intent);
+                break;
+            }
+            default:
+            {
+                break;
+            }
+        }
+        if(item.getItemId() != R.id.nav_invite
+                && item.getItemId() != R.id.nav_destination
+                && item.getItemId() != R.id.nav_language_change) {
+            drawerLayout.closeDrawer(GravityCompat.START);
+        }
         return true;
         //All the intent for the navigation drawer
     }

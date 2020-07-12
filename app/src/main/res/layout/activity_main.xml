@@ -44,7 +44,7 @@
                 android:layout_marginLeft="20dp"
                 android:layout_toRightOf="@+id/hamburger"
                 android:fontFamily="@font/open_sans_semi_bold"
-                android:text="Bhejo"
+                android:text="@string/app_name"
                 android:textColor="@color/anti_flash_white_background"
                 android:textSize="28sp" />
 
@@ -93,7 +93,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_alignParentBottom="true"
-            android:text="SEND" />
+            android:text="@string/send_button" />
 
         <Button
             android:id="@+id/receive"
@@ -101,7 +101,7 @@
             android:layout_height="wrap_content"
             android:layout_alignParentBottom="true"
             android:layout_toRightOf="@+id/send"
-            android:text="RECEIVE" />
+            android:text="@string/receive_button" />
     </RelativeLayout>
 
 </androidx.drawerlayout.widget.DrawerLayout>
