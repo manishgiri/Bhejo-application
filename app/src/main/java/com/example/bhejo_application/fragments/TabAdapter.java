@@ -1,4 +1,4 @@
-package com.example.bhejo_application;
+package com.example.bhejo_application.fragments;
 import android.content.Context;
 
 

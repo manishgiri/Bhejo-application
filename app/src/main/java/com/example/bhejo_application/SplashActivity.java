@@ -9,7 +9,13 @@ import android.widget.ImageView;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import java.io.File;
+
 public class SplashActivity extends AppCompatActivity {
+
+    //Variable
+    private File storage;
+    private String[] allPath;
 
     ImageView appLogo;
 
@@ -23,6 +29,15 @@ public class SplashActivity extends AppCompatActivity {
         //Animation
         appLogo = findViewById(R.id.appLogo);
         appLogo.animate().alpha(1f).setDuration(1000);
+
+        //Load data here
+        allPath = StorageUtil.getStorageDirectories(this);
+
+        for (String path: allPath) {
+            storage = new File(path);
+            System.out.println(storage);
+            Method.load_Directory_Files(storage);
+        }
 
         //Route
         new Handler().postDelayed(new Runnable() {
