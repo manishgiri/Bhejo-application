@@ -116,13 +116,13 @@ public class MediaStoreAdapter extends RecyclerView.Adapter<MediaStoreAdapter.Vi
                         MediaStore.Images.Thumbnails.MICRO_KIND,
                         null
                 );
-            case MediaStore.Files.FileColumns.MEDIA_TYPE_VIDEO:
-                return MediaStore.Video.Thumbnails.getThumbnail(
-                    mActivity.getContentResolver(),
-                        mMediaStoreCursor.getLong(idIndex),
-                        MediaStore.Video.Thumbnails.MICRO_KIND,
-                        null
-                );
+//            case MediaStore.Files.FileColumns.MEDIA_TYPE_VIDEO:
+//                return MediaStore.Video.Thumbnails.getThumbnail(
+//                    mActivity.getContentResolver(),
+//                        mMediaStoreCursor.getLong(idIndex),
+//                        MediaStore.Video.Thumbnails.MICRO_KIND,
+//                        null
+//                );
             default:
                 return null;
         }

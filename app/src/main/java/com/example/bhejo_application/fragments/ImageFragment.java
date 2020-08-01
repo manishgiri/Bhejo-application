@@ -108,10 +108,10 @@ public class ImageFragment extends Fragment implements
                 MediaStore.Files.FileColumns.MEDIA_TYPE
         };
         String selection = MediaStore.Files.FileColumns.MEDIA_TYPE + "="
-                + MediaStore.Files.FileColumns.MEDIA_TYPE_IMAGE
-                + " OR "
-                + MediaStore.Files.FileColumns.MEDIA_TYPE + "="
-                + MediaStore.Files.FileColumns.MEDIA_TYPE_VIDEO;
+                + MediaStore.Files.FileColumns.MEDIA_TYPE_IMAGE;
+//                + " OR "
+//                + MediaStore.Files.FileColumns.MEDIA_TYPE + "="
+//                + MediaStore.Files.FileColumns.MEDIA_TYPE_VIDEO;
         return new CursorLoader(
                 getContext(),
                 MediaStore.Files.getContentUri("external"),
