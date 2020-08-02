@@ -22,6 +22,14 @@ public class Method {
                             break;
                         }
                     }
+                    for (String extension: Constant.musicExtensions){
+                        //check the type of file
+                        if(name.endsWith(extension)){
+                            Constant.allMusicFiles.add(fileList[i]);
+                            //when we found file
+                            break;
+                        }
+                    }
                 }
             }
         }
